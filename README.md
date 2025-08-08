@@ -35,3 +35,14 @@ python tof_pet_lm.py
 When imported, pyparallelproj will test whether a CUDA GPU is available or not and run all projections on the GPU using the CUDA libs if possible.
 
 If you want to explicitely disable all visible GPUs (e.g. to test the OpenMP libraries) or you want to use a specific CUDA device, set the enviroment variable `CUDA_VISIBLE_DEVICES`
+
+
+## Installation
+```bash
+cd pyparallelproj
+python setup.py sdist
+cd dist
+pip install pyparallelproj-0.1.dev1+gf77b029.tar.gz
+```
+
+
