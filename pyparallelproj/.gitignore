@@ -1,0 +1,7 @@
+*/lib/*
+*/include/*
+*/bin/*
+*/share/*
+*/cmake/*
+CMAKE_INSTALL_LIBDIR__*
+.vscode/*
