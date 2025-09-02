@@ -2,7 +2,6 @@ import setuptools
 
 setuptools.setup(
     name="pyparallelproj",
-    use_scm_version={'fallback_version': 'unkown'},
     setup_requires=['setuptools_scm'],
     author="Georg Schramm,",
     author_email="georg.schramm@kuleuven.be",
