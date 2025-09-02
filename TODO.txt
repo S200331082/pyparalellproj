@@ -1,0 +1,1 @@
+- use cupy to detect number of GPUs to get rid of numba
